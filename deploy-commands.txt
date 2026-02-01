@@ -1,0 +1,17 @@
+# Initialize git repository
+git init
+
+# Add all files
+git add .
+
+# Make first commit
+git commit -m "Initial commit: Dire Dawa Coffee House website"
+
+# Add your GitHub repository as origin (replace YOUR_USERNAME with your GitHub username)
+git remote add origin https://github.com/YOUR_USERNAME/dire-dawa-coffee-house.git
+
+# Create and switch to main branch
+git branch -M main
+
+# Push to GitHub
+git push -u origin main
